@@ -60,4 +60,4 @@ A motor should not be connected directly to the Arduino's digital output pins.
 
 ### Arduino Motor Control Setup
 
-![Arduino Fan Circuit](DC FAN.png)
+![Arduino Fan Circuit](DC%20FAN.png)
